@@ -116,6 +116,6 @@ root@u24srv10:~#
 Задание для CRON
 ```
 crontab -e
-0 */1 * * * /bin/bash -l -c '/path/simple_parser.sh /path/access.log  
+0 * * * * /bin/bash -l -c "/path/simple_parser.sh /path/access.log" >> /path/simple_parser.log 2>&1  
 ```
 #### ДЗ-10 выполнено (без фактической отправки почтового сообщения)
